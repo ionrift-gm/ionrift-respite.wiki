@@ -8,7 +8,7 @@ This wiki is a redirect. All guides, setup walkthroughs, and troubleshooting for
 
 ## Quick Links
 
-- [Trailer](https://youtu.be/96oknmWDTfE) - 60 second overview
+- [Trailer](https://youtu.be/nKByCDttG3M) - 2 minute overview
 - [Setup: Core Library](https://github.com/ionrift-gm/ionrift-library/wiki/1-Setup-Core-Library) - Installation and creature indexing
 - [Setup: Respite](https://github.com/ionrift-gm/ionrift-library/wiki/6-Setup-Respite) - Installation, settings, and starting a rest
 
